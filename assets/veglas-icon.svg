@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="name">
+  <title id="name">Веглас</title>
+  <path fill="#c7430b" d="M29.5 1.4Q32 0 34.5 1.4L57.5 14.7Q60 16.1 60 19V45Q60 47.9 57.5 49.3L34.5 62.6Q32 64 29.5 62.6L6.5 49.3Q4 47.9 4 45V19Q4 16.1 6.5 14.7Z"/>
+  <path fill="white" fill-rule="evenodd" d="M20 12C36 12 44 17 44 24C44 27 43 29 41 30C44 32 46 35 46 40C46 49 39 52 27 52H20ZM27 18V46C35 46 39 44 39 40C39 35 35 33 30 31C35 29 37 27 37 24C37 21 34 19 27 18Z"/>
+</svg>
